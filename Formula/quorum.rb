@@ -1,8 +1,8 @@
 class Quorum < Formula
   desc "Panel of Codex reviewers for your PRs: review, fix, wait for CI, repeat"
   homepage "https://github.com/yonnock/quorum"
-  url "https://github.com/yonnock/quorum/archive/refs/tags/v1.21.1.tar.gz"
-  sha256 "e3b4a902be320e3e86270f4dd305bed6b67f9765cb97566ff22e110c9f156ade"
+  url "https://github.com/yonnock/quorum/archive/refs/tags/v1.21.2.tar.gz"
+  sha256 "0857328b5af24e3f339621a1028353ff379ffeb917a92949b7b0768194e9b02e"
   license "MIT"
 
   depends_on "go" => :build
